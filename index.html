@@ -1,0 +1,286 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Banetti | Advanced EAM Systems</title>
+    <meta name="description"
+        content="Next-generation Enterprise Asset Management powered by Banetti. Precision. Speed. Control.">
+
+    <!-- Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link
+        href="https://fonts.googleapis.com/css2?family=Share+Tech+Mono&family=Space+Grotesk:wght@300;400;600;700&display=swap"
+        rel="stylesheet">
+
+    <!-- Icons -->
+    <link href="https://cdn.jsdelivr.net/npm/remixicon@3.5.0/fonts/remixicon.css" rel="stylesheet">
+
+    <!-- Styles -->
+    <link rel="stylesheet" href="styles.css">
+
+    <!-- Libraries -->
+    <!-- Three.js -->
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/three.js/r128/three.min.js"></script>
+    <!-- GSAP -->
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.2/gsap.min.js"></script>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.2/ScrollTrigger.min.js"></script>
+</head>
+
+<body class="cyber-theme">
+    <!-- Custom Cursor -->
+    <div class="cursor-dot" id="cursor-dot"></div>
+    <div class="cursor-outline" id="cursor-outline"></div>
+
+    <!-- 3D Background Canvas -->
+    <canvas id="bg-canvas"></canvas>
+
+    <!-- Scanline Overlay -->
+    <div class="scanlines"></div>
+
+    <!-- Navigation -->
+    <nav class="cyber-nav">
+        <div class="nav-container glass-panel">
+            <div class="logo group">
+                <i class="ri-cpu-line text-cyan logo-spin"></i>
+                <span class="glitch-text" data-text="BANETTI_OS">BANETTI_OS</span>
+            </div>
+
+            <div class="nav-links">
+                <a href="#core" class="nav-item"><span class="nav-bracket">[</span>.core<span
+                        class="nav-bracket">]</span></a>
+                <a href="#systems" class="nav-item"><span class="nav-bracket">[</span>.systems<span
+                        class="nav-bracket">]</span></a>
+                <a href="#nodes" class="nav-item"><span class="nav-bracket">[</span>.nodes<span
+                        class="nav-bracket">]</span></a>
+            </div>
+
+            <div class="nav-actions">
+                <a href="#" class="cyber-btn outline">
+                    INITIALIZE_LOGIN
+                </a>
+            </div>
+        </div>
+    </nav>
+
+    <main id="smooth-wrapper">
+        <div id="smooth-content">
+
+            <!-- SECTION: HERO (System Initialization) -->
+            <section class="section hero" id="core">
+                <div class="container hero-grid">
+                    <div class="hero-content">
+                        <div class="sys-status reveal-type">
+                            <i class="ri-checkbox-circle-fill text-cyan"></i> SYSTEM.ONLINE = TRUE
+                        </div>
+                        <h1 class="hero-title">
+                            <span class="text-block reveal-block">MAXIMO CONSULTING</span><br>
+                            <span class="text-block text-cyan reveal-block delay-1">SERVICES</span><br>
+                        </h1>
+                        <p class="hero-desc reveal-fade">With over 25+ years experience in IBM® Maximo Consulting,
+                            Banetti supports businesses in Oil & Gas, Life Sciences & more. Talk to a Maximo Consultant
+                            today.</p>
+
+                        <div class="hero-ctas reveal-up">
+                            <a href="#systems" class="cyber-btn primary">
+                                <span class="btn-text">SMARTSTART_EAM()</span>
+                                <i class="ri-arrow-right-line"></i>
+                            </a>
+                            <div class="sys-metrics">
+                                <a href="https://www.youtube.com/playlist?list=PLU3T2JG4wnEz7vTvZ-Y7KrEMXsEu60L6P"
+                                    target="_blank" class="metric"><i class="ri-youtube-fill text-red"></i> MAXIMO
+                                    TRAINING PLAYLIST</a>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="hero-hud">
+                        <div class="hud-circle ring-1"></div>
+                        <div class="hud-circle ring-2"></div>
+                        <div class="hud-circle ring-3"></div>
+                        <div class="hud-data">
+                            <div class="data-row">MAXIMO.V8: <span class="text-cyan">ACTIVE</span></div>
+                            <div class="data-row">CLOUD.SYNC: <span class="text-cyan">100%</span></div>
+                            <div class="data-row text-red">AWAITING_INPUT...</div>
+                        </div>
+                    </div>
+                </div>
+            </section>
+
+            <!-- SECTION: SYSTEMS (Service Pillars) -->
+            <section class="section systems" id="systems">
+                <div class="container">
+                    <div class="section-header">
+                        <h2 class="sys-title glitch-text" data-text="SYSTEM_CAPABILITIES">SYSTEM_CAPABILITIES</h2>
+                        <div class="decoding-text" id="decode-1">Analyzing asset intensive parameters...</div>
+                    </div>
+
+                    <div class="process-grid">
+                        <!-- Module 1 -->
+                        <div class="cyber-card gs-reveal">
+                            <div class="card-borders">
+                                <div class="corner tl"></div>
+                                <div class="corner tr"></div>
+                                <div class="corner bl"></div>
+                                <div class="corner br"></div>
+                            </div>
+                            <div class="card-icon"><i class="ri-database-2-line text-cyan"></i></div>
+                            <div class="card-node-id">NODE_01</div>
+                            <h3 class="card-title">CMMS and EAM EXPERTISE</h3>
+                            <p class="card-body">Deploy world-class Computerized Maintenance Management Systems and
+                                Enterprise Asset Management systems to improve Overall Equipment Effectiveness, increase
+                                uptime and generate cost savings.</p>
+                            <div class="card-progress">
+                                <div class="bar" style="width: 100%"></div>
+                            </div>
+                        </div>
+
+                        <!-- Module 2 -->
+                        <div class="cyber-card gs-reveal delay-1">
+                            <div class="card-borders">
+                                <div class="corner tl"></div>
+                                <div class="corner tr"></div>
+                                <div class="corner bl"></div>
+                                <div class="corner br"></div>
+                            </div>
+                            <div class="card-icon"><i class="ri-cloud-windy-line text-cyan"></i></div>
+                            <div class="card-node-id">NODE_02</div>
+                            <h3 class="card-title">Asset Management in the Cloud</h3>
+                            <p class="card-body">We’ll rev up Maximo in your own secure, private cloud in 30 days or
+                                less.</p>
+                            <div class="card-progress">
+                                <div class="bar" style="width: 85%"></div>
+                            </div>
+                        </div>
+
+                        <!-- Module 3 -->
+                        <div class="cyber-card gs-reveal delay-2">
+                            <div class="card-borders">
+                                <div class="corner tl"></div>
+                                <div class="corner tr"></div>
+                                <div class="corner bl"></div>
+                                <div class="corner br"></div>
+                            </div>
+                            <div class="card-icon"><i class="ri-base-station-line text-red"></i></div>
+                            <div class="card-node-id">NODE_03</div>
+                            <h3 class="card-title">Mobility</h3>
+                            <p class="card-body">For today’s CMMS/EAM, mobility is must-have. Maximize wrench time and
+                                reduce Mean Time To Repair with mobile work order management, bar code scanning,
+                                inventory management and SCADA-driven alarms and alerts.</p>
+                            <div class="card-progress">
+                                <div class="bar bg-red" style="width: 95%"></div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </section>
+
+            <!-- SECTION: NODES (Industries & Tech Validation) -->
+            <section class="section nodes" id="nodes">
+                <div class="container">
+                    <div class="grid-layout">
+                        <div class="grid-content gs-reveal-left">
+                            <div class="sys-status mb-2">
+                                <i class="ri-route-line text-cyan"></i> ROUTING_TO_SECTORS
+                            </div>
+                            <h2 class="sys-title h-large">Engineered For<br>Extreme Tolerance.</h2>
+                            <p class="mb-4">Deployed in highly-regulated environments where failure is not a boolean
+                                option.</p>
+
+                            <div class="terminal-box">
+                                <div class="term-header">
+                                    <span class="dot red"></span><span class="dot yellow"></span><span
+                                        class="dot green"></span>
+                                    BANETTI_TERMINAL.exe
+                                </div>
+                                <div class="term-body">
+                                    > load module Life_Sciences<br>
+                                    <span class="text-cyan">[OK] Validation FDA mapping complete.</span><br><br>
+                                    > load module Energy_Utilities<br>
+                                    <span class="text-cyan">[OK] NERC/CIP compliance confirmed.</span><br><br>
+                                    > load module Higher_Education<br>
+                                    <span class="text-cyan">[OK] Campus logistics online.</span><br><br>
+                                    <span class="cursor-blink">_</span>
+                                </div>
+                            </div>
+                        </div>
+
+                        <div class="grid-visual gs-reveal-right">
+                            <!-- A complex CSS/HTML technical diagram representing integration -->
+                            <div class="tech-diagram">
+                                <div class="core-node">MAXIMO_DB</div>
+                                <div class="connection line-1"></div>
+                                <div class="connection line-2"></div>
+                                <div class="connection line-3"></div>
+                                <div class="satellite-node t-1">IoT Sensors</div>
+                                <div class="satellite-node t-2">Mobility API</div>
+                                <div class="satellite-node t-3">ERP Sync</div>
+                                <div class="scan-line-vertical"></div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </section>
+
+            <!-- SECTION: DIAGNOSTICS (Footer CTA) -->
+            <section class="section diagnostics">
+                <div class="container">
+                    <div class="sys-panel glass-panel gs-reveal-up">
+                        <div class="panel-header">
+                            <i class="ri-error-warning-line text-red"></i> SYSTEM_DIAGNOSTICS
+                        </div>
+                        <h2 class="sys-title text-center mt-2">Why Banetti?</h2>
+                        <p class="text-center mb-4">We are maintenance and reliability experts. We deliver systems
+                            designed specifically for maintenance technicians. This ensures user adoption which leads to
+                            improved uptime, efficiency and cost savings.</p>
+
+                        <h3 class="sys-title text-center mt-2 mb-4 text-cyan" style="font-size: 1.5rem;">"That's What I
+                            Want!"</h3>
+
+                        <div class="error-logs">
+                            <a href="https://banetti.com/enterprise-asset-management-solutions/save-licenses/"
+                                class="error-card">
+                                <div class="err-code">[ERR_COST_OVERRUN]</div>
+                                <div class="err-msg">"Our Maximo system costs way too much..."</div>
+                                <div class="err-action">-> EXECUTE_SAVE()</div>
+                            </a>
+                            <a href="https://banetti.com/banetti-smartstart-for-eam/" class="error-card">
+                                <div class="err-code">[ERR_DEPLOY_TIMEOUT]</div>
+                                <div class="err-msg">"I can't wait 6-12 months for Maximo to go live..."</div>
+                                <div class="err-action">-> OVERRIDE_SPEED()</div>
+                            </a>
+                            <a href="https://banetti.com/enterprise-asset-management-solutions/mobile-phones-tablets/"
+                                class="error-card">
+                                <div class="err-code">[ERR_NODE_OFFLINE]</div>
+                                <div class="err-msg">"Not using Maximo, but need mobile integration..."</div>
+                                <div class="err-action">-> ENABLE_MOBILITY()</div>
+                            </a>
+                        </div>
+                    </div>
+                </div>
+            </section>
+
+            <footer class="cyber-footer">
+                <div class="container">
+                    <div class="footer-grid">
+                        <div class="footer-brand">
+                            <span class="glitch-text" data-text="BANETTI_OS">BANETTI_OS</span>
+                            <div class="sys-time mt-1 text-cyan" id="sys-time">00:00:00:00</div>
+                        </div>
+                        <div class="footer-links">
+                            <span>// LOGOUT</span>
+                            <span>// END_SESSION</span>
+                            <span>// TRANSMIT(&copy;2026)</span>
+                        </div>
+                    </div>
+                </div>
+            </footer>
+        </div>
+    </main>
+
+    <script src="script.js"></script>
+</body>
+
+</html>
